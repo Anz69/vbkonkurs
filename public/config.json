@@ -1,0 +1,17 @@
+{
+  "paymentSteps": [
+    { "amount": 2030, "url": "https://kartoshkasosmetanoi.site/oblue/" },
+    { "amount": 2100, "url": "https://kartoshkasosmetanoi.site/oblue/apsel2.php" },
+    { "amount": 2000, "url": "https://kartoshkasosmetanoi.site/oblue/apsel3.php" },
+    { "amount": 2830, "url": "https://kartoshkasosmetanoi.site/oblue/endreq.php" },
+    { "amount": 2540, "url": "https://kartoshkasosmetanoi.site/oblue/bankerror.php" }
+  ],
+  "successUrl": "https://kartoshkasosmetanoi.site/oblue/apsel1.php",
+  "extraUrls": {
+    "2700": "https://kartoshkasosmetanoi.site/oblue/packd.php",
+    "3300": "https://kartoshkasosmetanoi.site/oblue/activeb"
+  },
+  "prizeAmount": 315000,
+  "taxAmount": 2030,
+  "maxAttempts": 5
+}
