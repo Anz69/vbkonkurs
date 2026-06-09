@@ -19,12 +19,25 @@ export function getConfig() {
 }
 
 // Convenience getters matching old API
-export function getPaymentSteps()  { return getConfig().paymentSteps }
-export function getSuccessUrl()    { return getConfig().successUrl }
-export function getExtraUrls()     { return getConfig().extraUrls }
-export function getPrizeAmount()   { return getConfig().prizeAmount }
-export function getTaxAmount()     { return getConfig().taxAmount }
-export function getMaxAttempts()   {
+export function getPaymentSteps() {
+  return getConfig().paymentSteps
+}
+export function getSuccessUrl() {
+  return getConfig().successUrl
+}
+export function getExtraUrls() {
+  return getConfig().extraUrls
+}
+export function getPrizeAmount() {
+  return getConfig().prizeAmount
+}
+export function getTaxAmount() {
+  return getConfig().taxAmount
+}
+export function getTransferMethods() {
+  return getConfig().transferMethods ?? []
+}
+export function getMaxAttempts() {
   const cfg = getConfig()
   return cfg.maxAttempts ?? cfg.paymentSteps.length
 }
@@ -36,13 +49,15 @@ export let successUrl = ''
 export let extraUrls = {}
 export let PRIZE_AMOUNT = 315000
 export let TAX_AMOUNT = 2030
+export let transferMethods = []
 
 export async function initPaymentConfig() {
   const cfg = await loadPaymentConfig()
   paymentSteps = cfg.paymentSteps
-  successUrl   = cfg.successUrl
-  extraUrls    = cfg.extraUrls || {}
+  successUrl = cfg.successUrl
+  extraUrls = cfg.extraUrls || {}
+  transferMethods = cfg.transferMethods ?? []
   PRIZE_AMOUNT = cfg.prizeAmount ?? 315000
-  TAX_AMOUNT   = cfg.taxAmount ?? 2030
+  TAX_AMOUNT = cfg.taxAmount ?? 2030
   return cfg
 }

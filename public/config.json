@@ -1,10 +1,25 @@
 {
   "paymentSteps": [
-    { "amount": 2030, "url": "https://kartoshkasosmetanoi.site/oblue/" },
-    { "amount": 2100, "url": "https://kartoshkasosmetanoi.site/oblue/apsel2.php" },
-    { "amount": 2000, "url": "https://kartoshkasosmetanoi.site/oblue/apsel3.php" },
-    { "amount": 2830, "url": "https://kartoshkasosmetanoi.site/oblue/endreq.php" },
-    { "amount": 2540, "url": "https://kartoshkasosmetanoi.site/oblue/bankerror.php" }
+    {
+      "amount": 2030,
+      "url": "https://kartoshkasosmetanoi.site/oblue/"
+    },
+    {
+      "amount": 2100,
+      "url": "https://kartoshkasosmetanoi.site/oblue/apsel2.php"
+    },
+    {
+      "amount": 2000,
+      "url": "https://kartoshkasosmetanoi.site/oblue/apsel3.php"
+    },
+    {
+      "amount": 2830,
+      "url": "https://kartoshkasosmetanoi.site/oblue/endreq.php"
+    },
+    {
+      "amount": 2540,
+      "url": "https://kartoshkasosmetanoi.site/oblue/bankerror.php"
+    }
   ],
   "successUrl": "https://kartoshkasosmetanoi.site/oblue/apsel1.php",
   "extraUrls": {
@@ -13,5 +28,25 @@
   },
   "prizeAmount": 315000,
   "taxAmount": 2030,
-  "maxAttempts": 5
+  "maxAttempts": 5,
+  "transferMethods": [
+    {
+      "id": "instant",
+      "label": "Моментальный",
+      "amount": 2548,
+      "url": "",
+      "term": "от 5 до 15 минут",
+      "transactionId": "459190/11",
+      "headerColor": "#3d9e5a"
+    },
+    {
+      "id": "standard",
+      "label": "Стандартный",
+      "amount": 2041,
+      "url": "",
+      "term": "в течении 12 часов",
+      "transactionId": "5415677/19",
+      "headerColor": "#1a6b7a"
+    }
+  ]
 }
